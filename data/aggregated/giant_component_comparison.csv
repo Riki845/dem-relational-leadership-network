@@ -1,0 +1,16 @@
+metric,with_mega_team,without_mega_team,change
+network_authors,28170.0,27920.0,-250.0
+network_edges,92700.0,57987.0,-34713.0
+network_components,5731.0,5733.0,2.0
+network_isolates,1246.0,1246.0,0.0
+giant_component_authors,9893.0,9637.0,-256.0
+giant_component_edges,65376.0,30656.0,-34720.0
+giant_component_author_share_pct,35.11892083777068,34.51647564469914,-0.6024451930715387
+giant_component_core_authors,400.0,400.0,0.0
+giant_component_mean_degree,13.216617810573133,6.362145896025734,-6.854471914547399
+giant_component_median_degree,4.0,4.0,0.0
+giant_component_max_degree,276.0,220.0,-56.0
+giant_component_density,0.0013360915700134585,0.0006602476023272867,-0.0006758439676861718
+giant_component_mean_clustering,0.7750864813759198,0.7688575589448694,-0.006228922431050443
+giant_component_transitivity,0.9721008900077318,0.5759113557535886,-0.39618953425414316
+giant_component_repeat_edges,2643.0,2642.0,-1.0

@@ -1,0 +1,47 @@
+# Licensed raw bibliographic exports (never commit to public repository)
+data/raw/*
+!data/raw/README.md
+**/scopus.csv
+**/orig_scopus.csv
+**/wos*.txt
+**/savedrecs*
+**/scimago*.csv
+**/All_Articles.csv
+**/All_Authors.csv
+**/All_ArticleAuthor.csv
+**/All_Citation.csv
+**/All_Affiliation.csv
+**/All_Journal.csv
+**/All_Scimagodb.csv
+
+# Non-anonymized intermediate tables, graph XMLs, and HTML explorers
+*nodos_*.csv
+*aristas_*.csv
+*panel_autor_*.csv
+*indicadores_periodo*.csv
+*documentos_*.csv
+*principales_autores_*.csv
+*autores_que_salen_*.csv
+*relaciones_no_resueltas*.csv
+*.gexf
+network_data.json
+Explorar_colaboracion.html
+Informe_liderazgo*.html
+
+# Compiled binaries and transient model rebuild outputs
+code/brandes
+code/brandes.exe
+outputs/network_build/
+outputs/sensitivity_check/
+outputs/rebuilt_summaries/
+
+# Credentials, Python caches, virtual environments, OS artifacts
+.env
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

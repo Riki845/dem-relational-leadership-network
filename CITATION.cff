@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Relational leadership and collaboration in the scientific network surrounding digital entrepreneurial marketing: An exploratory longitudinal analysis"
+message: "If you use this replication archive or anonymized panel dataset, please cite the accompanying manuscript."
+type: software
+authors:
+  - family-names: "Study Authors"
+    given-names: "(To be populated upon acceptance / double-blind review)"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+keywords:
+  - digital entrepreneurial marketing
+  - scientific collaboration network
+  - relational leadership
+  - betweenness centrality
+  - longitudinal panel analysis
+  - scientometrics
+abstract: >-
+  Replication code, anonymized author-period panels, anonymized giant-component
+  co-authorship networks, aggregated tables, model diagnostics, and publication
+  figures for an exploratory longitudinal study of brokerage and collaboration
+  recurrence in the scientific network surrounding digital entrepreneurial
+  marketing (2017-2025).
+repository-code: "https://github.com/<user>/<repository>"

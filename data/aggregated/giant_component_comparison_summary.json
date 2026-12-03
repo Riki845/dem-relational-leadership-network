@@ -1,0 +1,47 @@
+{
+    "with_mega_team":  {
+                           "network_authors":  28170,
+                           "network_edges":  92700,
+                           "network_components":  5731,
+                           "network_isolates":  1246,
+                           "giant_component_authors":  9893,
+                           "giant_component_edges":  65376,
+                           "giant_component_author_share_pct":  35.11892083777068,
+                           "giant_component_core_authors":  400,
+                           "giant_component_mean_degree":  13.216617810573133,
+                           "giant_component_median_degree":  4.0,
+                           "giant_component_max_degree":  276,
+                           "giant_component_density":  0.0013360915700134585,
+                           "giant_component_mean_clustering":  0.7750864813759198,
+                           "giant_component_transitivity":  0.9721008900077318,
+                           "giant_component_repeat_edges":  2643
+                       },
+    "without_mega_team":  {
+                              "network_authors":  27920,
+                              "network_edges":  57987,
+                              "network_components":  5733,
+                              "network_isolates":  1246,
+                              "giant_component_authors":  9637,
+                              "giant_component_edges":  30656,
+                              "giant_component_author_share_pct":  34.51647564469914,
+                              "giant_component_core_authors":  400,
+                              "giant_component_mean_degree":  6.362145896025734,
+                              "giant_component_median_degree":  4.0,
+                              "giant_component_max_degree":  220,
+                              "giant_component_density":  0.0006602476023272867,
+                              "giant_component_mean_clustering":  0.7688575589448694,
+                              "giant_component_transitivity":  0.5759113557535886,
+                              "giant_component_repeat_edges":  2642
+                          },
+    "changes":  {
+                    "removed_edges":  34713,
+                    "team_pairs_retained_via_other_docs":  3,
+                    "authors_without_other_docs":  250,
+                    "authors_exiting_giant_component":  256,
+                    "authors_moving_to_other_components":  6,
+                    "core_authors_exiting_giant_component":  0,
+                    "mega_team_authors_remaining_in_giant":  12,
+                    "giant_component_author_retention_share":  0.974123117355706,
+                    "components_formed_by_former_giant_authors":  3
+                }
+}

@@ -1,0 +1,25 @@
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:             retained_leader   No. Observations:                  669
+Model:                                 GEE   No. clusters:                      591
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   2
+Family:                           Binomial   Mean cluster size:                 1.1
+Dependence structure:         Independence   Num. iterations:                     2
+Date:                     Sun, 25 Oct 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         01:12:44
+==========================================================================================
+                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                 -2.6316      1.585     -1.660      0.097      -5.738       0.475
+C(period)[T.2020-2022]    -1.9002      0.367     -5.179      0.000      -2.619      -1.181
+repeat_10pp                0.3581      0.129      2.768      0.006       0.104       0.612
+intermed_sd                0.2653      0.087      3.033      0.002       0.094       0.437
+log_pubs                   0.3294      1.318      0.250      0.803      -2.254       2.913
+log_degree                 0.9674      1.264      0.765      0.444      -1.510       3.445
+log_mean_team             -1.4564      1.587     -0.918      0.359      -4.566       1.653
+log_tenure                 0.5438      0.150      3.621      0.000       0.249       0.838
+==============================================================================
+Skew:                          1.1833   Kurtosis:                       0.7041
+Centered skew:                 0.0000   Centered kurtosis:              4.1953
+==============================================================================

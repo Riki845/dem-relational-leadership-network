@@ -1,0 +1,16 @@
+[
+  {
+    "scenario": "complete",
+    "alternate_start_alpha": 5,
+    "converged": true,
+    "beta_difference": -7.842519086451172e-05,
+    "max_abs_average_gradient": 5.8713893663696934e-06
+  },
+  {
+    "scenario": "no_mega_team",
+    "alternate_start_alpha": 5,
+    "converged": true,
+    "beta_difference": 1.3763072556488565e-05,
+    "max_abs_average_gradient": 2.391703116185692e-06
+  }
+]

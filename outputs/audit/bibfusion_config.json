@@ -1,0 +1,21 @@
+{
+    "bibfusion_version":  "1.0.0",
+    "bibfusion_git_revision":  "ffda6561f812a2645c9fb234fa0536a798d694e3",
+    "python_version":  "3.13.16",
+    "dependencies":  {
+                         "bibfusion":  "1.0.0",
+                         "pandas":  "2.2.3",
+                         "numpy":  "2.1.3",
+                         "requests":  "2.32.4",
+                         "rapidfuzz":  "3.14.6"
+                     },
+    "prepared_utc":  "2026-10-09T14:24:34.966611+00:00",
+    "completed_utc":  "2026-10-09T08:02:48.193147+00:00",
+    "completion_status":  "generated_outputs_audited_in_downstream_pipeline",
+    "input_counts":  {
+                         "scopus_records":  230,
+                         "wos_records":  200,
+                         "combined_raw_records":  430,
+                         "deduplicated_core_documents":  377
+                     }
+}

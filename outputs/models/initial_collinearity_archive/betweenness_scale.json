@@ -1,0 +1,5 @@
+{
+  "transformation": "log1p(10000*normalized_betweenness)",
+  "mean": 0.17944792620225247,
+  "sd": 0.6932305839065888
+}

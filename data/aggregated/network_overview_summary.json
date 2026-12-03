@@ -1,0 +1,40 @@
+{
+    "core_corpus":  {
+                        "documents_with_authors":  368,
+                        "documents_with_2plus_authors":  332,
+                        "author_identifiers":  1170,
+                        "coauthorship_edges":  1979,
+                        "connected_components":  321,
+                        "isolated_authors":  29,
+                        "largest_component_size":  15,
+                        "largest_component_pct":  1.28
+                    },
+    "expanded_network":  {
+                             "documents_with_authors":  12923,
+                             "documents_with_2plus_authors":  10824,
+                             "author_identifiers":  28170,
+                             "coauthorship_edges":  92700,
+                             "connected_components":  5731,
+                             "isolated_authors":  1246,
+                             "largest_component_size":  9893,
+                             "largest_component_pct":  35.12
+                         },
+    "audit":  {
+                  "article_rows":  16716,
+                  "rows_flagged_core":  377,
+                  "canonical_core_documents":  377,
+                  "original_author_article_relations":  41271,
+                  "excluded_relations":  370,
+                  "exclusion_reasons":  {
+                                            "sr_missing_document_metadata":  130,
+                                            "sr_ambiguous_no_unique_link":  240
+                                        },
+                  "persons_with_multiple_openalex_ids":  838,
+                  "core_documents_year_2026":  45
+              },
+    "comparison":  {
+                       "new_edges_among_core_authors_via_references":  64,
+                       "new_edges_bridging_core_components":  61,
+                       "core_authors_in_expanded_giant_component":  400
+                   }
+}

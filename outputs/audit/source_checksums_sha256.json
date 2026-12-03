@@ -1,0 +1,17 @@
+{
+    "raw_licensed_inputs":  {
+                                "scopus.csv":  "0e449b4a6d7af21a89f5c0430ccc6fe19b668838dc734a87ef209bfff0432af3",
+                                "wos.txt":  "2a8e7dcb6b8b78e8ed04e30c26c8b335f3f23d33eb2fb58a41fdba37d245ebec",
+                                "scimago.csv":  "e544a928ea572bdcd219fc1cedb2fcc1ef1a6f700675219ba9206127e43fb60b",
+                                "country_reference_sha256":  "162416fd02e80bc95f84939f3cde3fcf575a0b377ae2abb7abd015d2ba5e4137"
+                            },
+    "bibfusion_harmonized_tables":  {
+                                        "All_Articles.csv":  "e52fd74a4e50223643b194cde1a58efac01c0c551ca88ce6b28f603a5b0aa2a4",
+                                        "All_Authors.csv":  "e8caa49081d122c8c69a4c989dcd4aefd740573826d130b1c50c56443b7fab3c",
+                                        "All_ArticleAuthor.csv":  "65d72e7f50769dab7508eab4782fdcb5b4a1e20c2c51da7feda155b8c885ad42",
+                                        "All_Citation.csv":  "e40d30d0e05ea4eb0ea77abdb9679cbcd1fb71a23657cbb1f075abbebe567b74"
+                                    },
+    "archived_network_nodes_input":  {
+                                         "nodos_ampliada.csv":  "0da106be5243f8166986a5844773b0ab548ed179a97ff612c7525a3e2f3baf63"
+                                     }
+}

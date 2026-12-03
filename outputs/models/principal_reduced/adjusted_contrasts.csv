@@ -1,0 +1,9 @@
+scenario,hypothesis,variable,value_raw,adjusted_mean
+complete,H1,intermed_sd,0.0,1.5370521603417242
+complete,H1,intermed_sd,5.966777790318125e-06,1.5551047921114582
+complete,H2,repeat_10pp,0.0,0.16581299291940257
+complete,H2,repeat_10pp,0.5,0.37544260704833976
+no_mega_team,H1,intermed_sd,0.0,1.4096534535843772
+no_mega_team,H1,intermed_sd,7.88828250245447e-06,1.4198971717742361
+no_mega_team,H2,repeat_10pp,0.0,0.17352573668809423
+no_mega_team,H2,repeat_10pp,0.5,0.3263103121576218

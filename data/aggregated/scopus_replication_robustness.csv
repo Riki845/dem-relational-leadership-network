@@ -1,0 +1,12 @@
+hypothesis,specification,effect_type,estimate,ci_low,ci_high,p_value,n_obs,notes
+H1,NB2 primary (Scopus replication),IRR,1.260,1.053,1.507,0.012,2157,Robust cluster SE by identifier
+H1,Cluster bootstrap (B=200),IRR_CI,1.260,1.073,1.495,,2157,Author-level cluster bootstrap 95% CI
+H1,Poisson QML,IRR,1.137,0.986,1.312,0.078,2157,Robust cluster SE by identifier
+H1,Excluding teams >= 25 authors,IRR,1.154,1.021,1.304,0.022,2036,Large-team sensitivity check
+H1,Logistic (any new collaborator),OR,1.172,1.037,1.325,0.011,2157,Binary extensive margin
+H1,Core x betweenness interaction,IRR,1.064,0.855,1.323,0.578,2157,Differential slope test for core vs reference-only
+H2,GEE primary (top 10% threshold),OR,1.236,0.899,1.699,0.191,223,42 retention events
+H2,Cluster bootstrap (B=200),OR_CI,1.236,0.835,1.775,,223,Author-level cluster bootstrap 95% CI
+H2,Excluding teams >= 25 authors,OR,1.221,0.891,1.675,0.214,212,Large-team sensitivity check
+H2,Alternative threshold (top 20%),OR,1.290,1.054,1.580,0.014,378,Expanded leadership stratum
+H2,Alternative threshold (top 5%),OR,0.602,0.266,1.360,0.222,108,Restricted elite leadership stratum

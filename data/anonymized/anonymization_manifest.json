@@ -1,0 +1,39 @@
+{
+    "anonymization_version":  "1.0",
+    "method":  "Deterministic permutation of BibFusion PersonID tokens sorted by salted SHA-256 (\"DEM-A13-ANON-v1|\" + PersonID) and mapped to sequential integers 1..9893. Personal names (name/Label), raw PersonID strings, ORCID tokens, and crosswalk tables are omitted.",
+    "population_scope":  "Complete giant component (component_rank == 1, N = 9893 author identifiers)",
+    "files":  {
+                  "panel_author_period_complete.csv":  {
+                                                           "rows":  6681,
+                                                           "expected":  6681
+                                                       },
+                  "panel_author_period_no_mega_team.csv":  {
+                                                               "rows":  6426,
+                                                               "expected":  6426
+                                                           },
+                  "period_indicators_complete.csv":  {
+                                                         "rows":  8653,
+                                                         "expected":  8653
+                                                     },
+                  "period_indicators_no_mega_team.csv":  {
+                                                             "rows":  8398,
+                                                             "expected":  8398
+                                                         },
+                  "giant_component_nodes_complete.csv":  {
+                                                             "rows":  9893,
+                                                             "expected":  9893
+                                                         },
+                  "giant_component_edges_complete.csv":  {
+                                                             "rows":  65376,
+                                                             "expected":  65376
+                                                         },
+                  "giant_component_nodes_no_mega_team.csv":  {
+                                                                 "rows":  9637,
+                                                                 "expected":  9637
+                                                             },
+                  "giant_component_edges_no_mega_team.csv":  {
+                                                                 "rows":  30656,
+                                                                 "expected":  30656
+                                                             }
+              }
+}

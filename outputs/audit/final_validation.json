@@ -1,0 +1,21 @@
+{
+    "panels":  [
+                   {
+                       "panel":  "complete",
+                       "rows":  6681,
+                       "unique_authors":  5845,
+                       "leaders_at_risk":  669,
+                       "retained":  140
+                   },
+                   {
+                       "panel":  "no_mega_team",
+                       "rows":  6426,
+                       "unique_authors":  5591,
+                       "leaders_at_risk":  643,
+                       "retained":  132
+                   }
+               ],
+    "all_eight_models_converged":  true,
+    "no_future_window_overlap":  true,
+    "unique_author_period":  true
+}

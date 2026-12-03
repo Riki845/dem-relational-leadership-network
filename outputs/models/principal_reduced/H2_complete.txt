@@ -1,0 +1,24 @@
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:             retained_leader   No. Observations:                  669
+Model:                                 GEE   No. clusters:                      591
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   2
+Family:                           Binomial   Mean cluster size:                 1.1
+Dependence structure:         Independence   Num. iterations:                     2
+Date:                     Sun, 25 Oct 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         01:12:43
+==========================================================================================
+                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                 -4.0307      0.583     -6.912      0.000      -5.174      -2.888
+C(period)[T.2020-2022]    -1.9428      0.363     -5.353      0.000      -2.654      -1.231
+repeat_10pp                0.2734      0.087      3.137      0.002       0.103       0.444
+intermed_sd                0.2805      0.087      3.232      0.001       0.110       0.451
+log_pubs                   1.4533      0.383      3.796      0.000       0.703       2.204
+log_degree                -0.1606      0.185     -0.870      0.385      -0.522       0.201
+log_tenure                 0.5522      0.151      3.646      0.000       0.255       0.849
+==============================================================================
+Skew:                          1.1863   Kurtosis:                       0.7121
+Centered skew:                 0.0000   Centered kurtosis:              4.1216
+==============================================================================
